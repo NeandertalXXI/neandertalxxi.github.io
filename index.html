@@ -1,50 +1,48 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="es">
 <head>
-<meta charset="UTF-8">
+<meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>NEANDERTAL XXI | Open Source</title>
-<style>
-body {
-  margin: 0;
-  min-height: 100vh;
-  display: grid;
-  place-items: center;
-  background: radial-gradient(ellipse at center,
-    #17304a, #080d17 75%);
-  color: #ffffff;
-  font-family: Arial, sans-serif;
-  text-align: center;
-}
-main { padding: 30px; }
-h1 {
-  font-size: clamp(36px, 8vw, 85px);
-  color: #d4a574;
-  letter-spacing: 6px;
-}
-h2 { color: #69d9ff; }
-p { color: #b7c8db; line-height: 1.8; }
-.badge {
-  display: inline-block;
-  border: 1px solid #d4a574;
-  border-radius: 30px;
-  padding: 12px 25px;
-  color: #d4a574;
-}
-</style>
+<meta name="description" content="Neandertal XXI, comunidad de software gratuito y de código abierto. Descubre nuestros proyectos.">
+<meta name="theme-color" content="#090d18">
+<title>NEANDERTAL XXI — Tecnología libre</title>
+<link rel="icon" href="assets/emblema.webp" type="image/webp">
+<link rel="stylesheet" href="styles.css">
+<script src="app.js" defer></script>
 </head>
 <body>
-<main>
-<div class="badge">OPEN SOURCE PROJECT</div>
-<h1>NEANDERTAL XXI</h1>
-<h2>Del sílex al silicio</h2>
-<p>Tecnología libre. Evolución sin límites.</p>
-<p>Software gratuito y de código abierto para todos.</p>
-<p>Sin suscripciones. Sin publicidad. Sin barreras.</p>
-<br>
-<h3>PRÓXIMAMENTE</h3>
-<p>Un nuevo universo de aplicaciones.</p>
-<p>NEXUS 360</p>
+<a class="skip" href="#contenido">Saltar al contenido</a>
+<header class="header"><div class="wrap header-inner">
+<a class="brand" href="#inicio"><img src="assets/emblema.webp" alt="" width="44" height="44"><span>NEANDERTAL <b>XXI</b></span></a>
+<nav aria-label="Principal"><a href="#proyectos">Aplicaciones</a><a href="#descargas">Descargas</a><a href="#filosofia">Filosofía</a></nav>
+<a class="github" href="https://github.com/NeandertalXXI">GitHub ↗</a>
+</div></header>
+<main id="contenido">
+<section id="inicio" class="hero wrap">
+<div class="hero-copy"><span class="overline"><span class="dot"></span> SOFTWARE LIBRE</span><h1>Del sílex<br>al <em>silicio.</em></h1><p>Tecnología libre. Evolución sin límites.</p><p class="lead">Aplicaciones creadas para compartir, mejorar y evolucionar juntos. Gratuitamente, sin suscripciones ni publicidad.</p>
+<div class="actions"><a class="button primary" href="#proyectos">Explorar aplicaciones <span aria-hidden="true">→</span></a><a class="button secondary" href="https://github.com/NeandertalXXI">Ver organización ↗</a></div>
+</div>
+<div class="hero-art"><div class="orb"></div><img src="assets/emblema.webp" alt="Emblema Neandertal XXI: perfil humano cobrizo integrado con circuitos azul eléctrico" width="800" height="800"><span class="art-caption">ORÍGENES HUMANOS · FUTURO DIGITAL</span></div>
+</section>
+<section class="principles" aria-label="Principios del proyecto"><div class="wrap principles-inner"><div><strong>0 €</strong><span>Descargas gratuitas</span></div><div><strong>Abierto</strong><span>Código accesible</span></div><div><strong>Local</strong><span>Control de tus datos</span></div><div><strong>Comunidad</strong><span>Libertad de mejorar</span></div></div></section>
+<section id="proyectos" class="wrap section">
+<div class="section-title"><div><h2>Explora nuestro universo.</h2><p>Proyectos de la familia 360 en preparación para el público.</p></div><span class="label">CATÁLOGO DE PROYECTOS</span></div>
+<div class="controls"><div class="filters" role="group" aria-label="Filtrar por categoría"><button type="button" class="filter active" data-filter="todos" aria-pressed="true">Todos</button><button type="button" class="filter" data-filter="productividad" aria-pressed="false">Productividad</button><button type="button" class="filter" data-filter="ia" aria-pressed="false">Inteligencia artificial</button><button type="button" class="filter" data-filter="datos" aria-pressed="false">Datos y análisis</button></div><label class="search"><span aria-hidden="true">⌕</span><input id="buscar" type="search" placeholder="Buscar aplicación" aria-label="Buscar aplicación"></label></div>
+<div id="featured" class="feature project" data-category="productividad ia" data-name="NEXUS 360 suite inteligente">
+<div class="feature-copy"><span class="tag">SUITE INTELIGENTE</span><h3>NEXUS 360</h3><p>Un centro de mando visual para organizar y abrir tus aplicaciones, con integraciones locales y una experiencia unificada.</p><span class="status"><i></i> En desarrollo</span></div><div class="feature-visual" aria-hidden="true"><div class="orbit o1"></div><div class="orbit o2"></div><div class="orbit o3"></div><div class="nucleus">N<span>360</span></div></div>
+</div>
+<div class="grid" id="catalogo">
+<article class="card project blue" data-category="productividad" data-name="Business Control 360 gestión empresarial"><div class="card-top"><span class="monogram">BC</span><span class="tag">PRODUCTIVIDAD</span></div><h3>Business Control 360</h3><p>Gestión de contactos, tareas, proyectos y actividad profesional.</p><span class="status"><i></i> Publicación pendiente</span></article>
+<article class="card project gold" data-category="productividad datos" data-name="Biblioteca Digital 360 fotos archivos búsqueda"><div class="card-top"><span class="monogram">BD</span><span class="tag">ARCHIVOS</span></div><h3>Biblioteca Digital 360</h3><p>Organización y búsqueda de archivos y fotografías desde tu ordenador.</p><span class="status"><i></i> Publicación pendiente</span></article>
+<article class="card project cyan" data-category="ia" data-name="ATENEA asistente inteligencia artificial"><div class="card-top"><span class="monogram">A</span><span class="tag">INTELIGENCIA ARTIFICIAL</span></div><h3>ATENEA</h3><p>Un asistente visual personal con vocación de integración local.</p><span class="status"><i></i> En desarrollo</span></article>
+<article class="card project violet" data-category="ia productividad" data-name="Agente360 agentes IA automatización"><div class="card-top"><span class="monogram">AI</span><span class="tag">AUTOMATIZACIÓN</span></div><h3>AGENTE 360</h3><p>Asistentes y automatizaciones para tareas autorizadas por el usuario.</p><span class="status"><i></i> En desarrollo</span></article>
+<article class="card project green" data-category="datos" data-name="Quiniela 360 Intelligence fútbol estadísticas"><div class="card-top"><span class="monogram">Q</span><span class="tag">ANÁLISIS DE DATOS</span></div><h3>Quiniela 360 Intelligence</h3><p>Exploración de estadísticas e históricos deportivos. Los pronósticos no garantizan resultados.</p><span class="status"><i></i> Publicación pendiente</span></article>
+<article class="card project violet" data-category="datos ia" data-name="Oráculo 360 análisis escenarios"><div class="card-top"><span class="monogram">O</span><span class="tag">ANÁLISIS</span></div><h3>Oráculo 360</h3><p>Entorno experimental para explorar datos y escenarios.</p><span class="status"><i></i> En desarrollo</span></article>
+<article class="card project gold" data-category="productividad" data-name="Spa Control 360 reservas bienestar"><div class="card-top"><span class="monogram">SC</span><span class="tag">GESTIÓN</span></div><h3>Spa Control 360</h3><p>Edición genérica para gestionar citas, servicios y operaciones de centros de bienestar.</p><span class="status"><i></i> En preparación</span></article>
+</div><p id="sin-resultados" class="empty" hidden>No hay aplicaciones que coincidan con tu búsqueda.</p><p id="resultados" class="sr-only" aria-live="polite"></p>
+</section>
+<section id="descargas" class="wrap section download"><div><h2>Centro de descargas</h2><p>Las versiones públicas estarán disponibles aquí cuando hayan sido revisadas y preparadas para su distribución. Cada publicación incluirá sus requisitos, código fuente y datos de verificación.</p></div><div class="download-status"><span class="status"><i></i> Aún no hay versiones públicas</span><a class="button secondary" href="https://github.com/orgs/NeandertalXXI/repositories">Consultar repositorios ↗</a></div></section>
+<section id="filosofia" class="wrap section philosophy"><div><h2>El futuro se construye compartiendo.</h2><p>Una iniciativa de software libre, sin barreras económicas. Queremos que cualquiera pueda usar, estudiar, modificar y compartir nuestros programas respetando sus licencias.</p></div><div class="values"><div><h3>Privacidad</h3><p>Prioridad al funcionamiento local y al control de los datos.</p></div><div><h3>Transparencia</h3><p>Licencias, cambios y documentación con cada publicación.</p></div><div><h3>Colaboración</h3><p>Un espacio abierto a ideas, mejoras y aportaciones.</p></div></div></section>
 </main>
-</body>
-</html>
+<footer><div class="wrap footer-inner"><a class="brand" href="#inicio"><img src="assets/emblema.webp" alt="" width="42" height="42"><span>NEANDERTAL <b>XXI</b></span></a><p>Del sílex al silicio.</p><a href="https://github.com/NeandertalXXI/neandertalxxi.github.io">Código de la web ↗</a></div></footer>
+</body></html>
