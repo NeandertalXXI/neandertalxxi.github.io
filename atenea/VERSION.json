@@ -1,0 +1,7 @@
+{
+  "version": "1.0.0-beta.1",
+  "date": "2027-01-02",
+  "channel": "beta",
+  "license": "GPL-3.0",
+  "custom_photo_validation": "automated-simulated; physical test pending"
+}
